@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:8081/api"
+  baseURL: "https://ecommerce-backend-production-47e7.up.railway.app/api"
 });
 
 export default API;
